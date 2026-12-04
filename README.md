@@ -12,7 +12,7 @@ Two summers at BTG Pactual in São Paulo, most recently on MARS, their C#/.NET p
 
 ## Selected work
 
-**Trace**: a provenance graph that links each report about missing people after a disaster back to its original source (7,000+ nodes, 11,000+ edges in the demo). I built the NVIDIA Nemotron integration so the model only produces labels and deterministic code decides every action, with a spend-cap ledger and replayable runs, and owned the People module for identity matching with human review. First place, Agentic AI track, JacHacks at the University of Michigan, September 2026. [Repo](https://github.com/pathakanshu/trace)
+**Trace**: a provenance graph that links each report about missing people after a disaster back to its original source (7,000+ nodes, 11,000+ edges in the demo). I built the NVIDIA Nemotron integration so the model only produces labels and deterministic code decides every action, with a spend-cap ledger and replayable runs, and owned the People module for identity matching with human review. *First place*, Agentic AI track, JacHacks at the University of Michigan, September 2026. [Repo](https://github.com/pathakanshu/trace)
 
 **Pebble**: an AI companion that restructures dense documents for neurodivergent readers. I designed the 12-block dynamic prompt system that drives its document restructuring with GPT-4o on Azure OpenAI. First place and $10,000 at Microsoft's Azure Innovation Challenge, March 2026, among ~300 invited teams.
 
